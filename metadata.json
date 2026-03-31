@@ -1,0 +1,7 @@
+{
+  "name": "SmartKanaku",
+  "description": "Privacy-first personal finance and subscription management app with AI-powered receipt parsing and local-first storage.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
